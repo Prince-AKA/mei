@@ -1,6 +1,6 @@
 # The Method of Extended Innovations (MEI)
 
-This repository contains the unified MATLAB simulation pipeline (`run_mei_monte_carlo_audited.m`), fixed random seeds, and generated high-resolution figures (`.png`) used to produce all Monte Carlo benchmarks, verification tables (Tables I–II), and spectral threshold plots (Figures 1–2, plus a supplementary signed-perturbation sweep) in:
+This repository contains the unified MATLAB simulation pipeline (`run_mei_monte_carlo.m`), fixed random seeds, and generated high-resolution figures (`.png`) used to produce all Monte Carlo benchmarks, verification tables (Tables I–II), and spectral threshold plots (Figures 1–2, plus a supplementary signed-perturbation sweep) in:
 
 > **The Method of Extended Innovations: Perturbation-Regularized Rank-2 Matrix Residuals for Directional Gain Computation**  
 > Amir K. Afshar
@@ -25,7 +25,7 @@ This repository contains the unified MATLAB simulation pipeline (`run_mei_monte_
 1. **Requirements:** MATLAB (tested on R2022b and later; requires only base MATLAB functions, no external toolboxes).
 2. **Run the Pipeline:** Open MATLAB, navigate to this repository folder, and run:
    ```matlab
-   run_mei_monte_carlo_audited
+   run_mei_monte_carlo
    ```
 3. **Deterministic Seeding:** The script initializes MATLAB's Mersenne Twister generator with fixed seeds (`rng(20270108, 'twister')` for target/noise generation and `rng(20270120, 'twister')` for common random-direction streams) to guarantee exact numerical reproducibility.
 4. **Outputs:** Executing the script prints the complete **Table I** ($m = 3$ threshold summary) and **Table II** ($m = 2 \dots 15$ dimensional scaling summary) to the Command Window and exports `fig_mc_sweep.png`, `fig_dim_scaling.png`, and `fig_signed_epsilon.png` at 300 DPI.
