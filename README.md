@@ -1,4 +1,3 @@
-#mei
 # The Method of Extended Innovations (MEI)
 
 This repository contains the unified MATLAB simulation pipeline (`run_mei_monte_carlo_audited.m`), fixed random seeds, and generated high-resolution figures (`.png`) used to produce all Monte Carlo benchmarks, verification tables (Tables I–II), and spectral threshold plots (Figures 1–2, plus a supplementary signed-perturbation sweep) in:
